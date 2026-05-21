@@ -297,7 +297,7 @@ export const AddProduct: React.FC<AddProductProps> = ({ onCancel }) => {
                           <div className="bg-white p-4 rounded-2xl border border-slate-200 flex items-center justify-between">
                              <div>
                                 <p className="text-[10px] font-black text-slate-400 uppercase">Pilihan Ganda</p>
-                                <p className="text-xs font-bold text-slate-600">Bisa pilih > 1</p>
+                                <p className="text-xs font-bold text-slate-600">Bisa pilih &gt; 1</p>
                              </div>
                              <div 
                                 onClick={() => updateAddOnGroup(group.id, 'allowMultiple', !group.allowMultiple)}
